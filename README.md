@@ -19,12 +19,12 @@ Property testing is a powerful technique to help you ensure your code behaves co
 
 ## Contributing
 
-We welcome contributions to this repository! 
+We welcome contributions to this repository!
 Please read the [contribution guidelines](CONTRIBUTING.md) first, and follow the steps writen there.
 
 ## What is Property Testing
 
-Property testing is a technique where you define general properties (invariants) about your program, and then the testing framework generates random inputs to check whether the properties hold true. 
+Property testing is a technique where you define general properties (invariants) about your program, and then the testing framework generates random inputs to check whether the properties hold true.
 Unlike traditional unit tests, which test specific scenarios, property tests explore a broader set of possible inputs, including edge cases, and often find bugs that you might not have considered.
 
 For example, when testing a queue, a property might be that the size of the queue never goes negative after enqueue and dequeue operations, or that the first item dequeued is always the first one enqueued (FIFO).
@@ -88,6 +88,7 @@ Here are some popular property testing libraries that can help you get started i
 - **[ScalaCheck](https://github.com/typelevel/scalacheck)** - Scala
 - **[fast-check](https://github.com/dubzzz/fast-check)** - JavaScript
 - **[Test.check](https://github.com/clojure/test.check)** - Clojure
+- **[ephyra](https://github.com/datadog-labs/ephyra)** - Rust
 - **[Bombadil](https://github.com/antithesishq/bombadil)** - TypeScript (property-based testing for web and terminal UIs)
 - **[Hegel](https://github.com/hegeldev/hegel)** - Rust, Python, Go, Java, TypeScript, OCaml, C++, C# (multi-language property testing)
 
